@@ -1,0 +1,25 @@
+{
+  "overview": "A JEE Mains preparation LMS SaaS platform with a stunning glassmorphism UI. Features student dashboards, PYQ practice sessions, topic exploration, leaderboards, and admin tools — all with a dark theme and purple/indigo gradient design.",
+  "features": [
+    "Landing page with glassmorphism hero and pricing tiers",
+    "Student login and signup screens",
+    "Student dashboard with subject progress and streak tracker",
+    "PYQ Practice with MCQs and AI trick solution reveal",
+    "Topic Explorer with completion tracking and high-yield badges",
+    "Leaderboard with student rankings",
+    "Subscription upgrade page (Free vs Pro)",
+    "Admin dashboard with PDF upload UI and question management",
+    "Admin question editor with approve/reject workflow"
+  ],
+  "category": "education",
+  "tags": [
+    "jee",
+    "lms",
+    "saas",
+    "education",
+    "glassmorphism",
+    "dark-theme",
+    "mock-ui"
+  ],
+  "last_updated": "2026-04-14T07:06:41.289Z"
+}
